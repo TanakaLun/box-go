@@ -2,6 +2,7 @@
 
 Go 重写的 [Box](https://github.com/taamarin/box_for_magisk) Android 代理服务管理模块的业务逻辑
 - 推荐将binary放在`/data/adb/box/bin/box`使用
+- 仅作娱乐学习，不建议日常使用
 
 ## 功能
 
@@ -135,9 +136,8 @@ Go 版本读取与 Shell 版本相同的配置文件：
 | 总代码量 | ~5000 行 shell | ~1300 行 Go |
 | 产物大小 | ~200KB 脚本 | ~6.5MB 二进制 |
 | 运行时依赖 | busybox（强依赖） | 无 |
-| 启动速度 | ~2-5s | <1s |
+| 启动速度(理论) | ~2-5s | <1s |
 | 错误处理 | 吞错误 | 结构化日志 |
-| 可测试性 | 几乎无法测试 | 标准 Go 测试框架 |
 
 ## 已知限制
 
@@ -158,4 +158,4 @@ rm -rf box-go/
 
 ## License
 
-MIT
+[MIT](https://github.com/TanakaLun/box-go/blob/main/LICENSE)
